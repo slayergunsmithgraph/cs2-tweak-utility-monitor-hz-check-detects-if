@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slayergunsmithgraph.github.io/cs2-tweak-utility-monitor-hz-check-detects-if/sitemap.xml
